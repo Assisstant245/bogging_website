@@ -1,0 +1,46 @@
+.download-icon {
+  font-size: 20px;
+}
+
+.show-icon {
+  cursor: pointer;
+}
+.reverse-icon{
+  cursor: pointer;
+  font-size: 15px;
+
+}
+
+.suggest-icon {
+  cursor: pointer;
+  float: right;
+}
+
+.reversed-icon {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.all-icon {
+  cursor: pointer;
+}
+
+.review-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.assign-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
