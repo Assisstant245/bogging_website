@@ -37,8 +37,8 @@ const TeamMemberProfile = () => {
 
   return (
     <Layout>
-      <div className="relative bg-white shadow-lg py-16 mt-28 text-gray-800">
-        <div className="container mx-auto flex flex-col md:flex-row items-center md:items-start gap-x-10">
+      <div className="relative p-8 md:p-8 bg-white shadow-lg py-16 mt-28 text-gray-800">
+        <div className="container mx-auto lg:flex-row md:flex-col flex flex-col md:flex-row items-center md:items-start gap-x-10">
           <div className="flex-shrink-0 mt-6 relative rounded-full overflow-hidden border-4 border-[#DDD0C8] shadow-lg transition-all duration-300 hover:border-gray-900 group">
             <Image
               className="w-[150px] h-[150px] rounded-full object-cover shadow-xl transition-transform duration-500 hover:scale-105"
@@ -49,7 +49,7 @@ const TeamMemberProfile = () => {
             />
           </div>
 
-          <div className="flex-grow text-center md:text-left">
+          <div className="flex-grow lg:text-left text-center md:text-left">
             <h3 className="text-blue-400 uppercase tracking-wider text-md mb-2">
               {member.role}
             </h3>
@@ -62,12 +62,12 @@ const TeamMemberProfile = () => {
           </div>
 
           <div className="flex-shrink-0 text-center md:text-right">
-            <h4 className="text-blue-400 uppercase tracking-wider text-md mb-4">
+            <h4 className="text-blue-400 uppercase md:mt-4 tracking-wider text-md mb-4">
               Find {member.name} Elsewhere:
             </h4>
-            <ul className="space-y-4 flex flex-col items-center">
+            <ul className="flex space-x-8 items-center mx-12">
               {member.linkedin && (
-                <li>
+                <li className="mt-4 md:mb-4">
                   <a
                     href={member.linkedin}
                     target="_blank"

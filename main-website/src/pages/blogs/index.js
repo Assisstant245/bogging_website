@@ -64,7 +64,7 @@ const Blog = () => {
           {blogs.map((blog) => (
             <div
               key={blog.id}
-              className="w-full sm:w-full sm:flex-col flex-col lg:w-full  lg:mx-16 mb-4 p-4 flex lg:flex-row justify-between 
+              className="w-full sm:w-full sm:flex-col flex-col lg:w-full lg:mx-16 mb-4 p-4 flex lg:flex-row justify-between 
                 transform transition-all duration-300 hover:shadow-lg hover:shadow-gray-500/50 hover:-translate-y-1 
                 bg-white"
             >
@@ -104,7 +104,7 @@ const Blog = () => {
                   <div className="flex items-center space-x-2">
                     <FaBookOpen className="text-black" />
                     <span className="font-medium text-lg text-black">
-                      {`Read in ${Math.floor(Math.random() * 10) + 5} min`}
+                      Read in {Math.floor(Math.random() * 10) + 5} min
                     </span>
                   </div>
                   <div className="flex items-center space-x-2">
